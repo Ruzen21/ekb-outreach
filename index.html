@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#17181C">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>База рассылки · Екб и директологи</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F5F4F0;
+      --surface: #FFFFFF;
+      --surface-soft: #FAF9F6;
+      --ink: #17181C;
+      --ink-muted: #525660;
+      --border: #E5E3DC;
+      --border-strong: #D4D1C7;
+      --accent: #1E40AF;
+      --accent-soft: #EFF4FF;
+      --accent-border: #C7D7FE;
+      --ok: #15803D;
+      --ok-soft: #F0FDF4;
+      --ok-border: #BBF7D0;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-style: normal;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: "Golos Text", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 20px 14px 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .hero {
+      background: var(--ink);
+      color: #FFFFFF;
+      border-radius: var(--radius);
+      padding: 22px 20px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: #2563EB;
+      color: #FFFFFF;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: 24px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      color: #D1D5DB;
+      font-size: 14.5px;
+    }
+
+    .grid {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .hub-card {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 18px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s ease, transform 0.12s ease;
+    }
+
+    .hub-card:active {
+      transform: scale(0.99);
+    }
+
+    .hub-card:hover {
+      border-color: var(--accent);
+    }
+
+    .hub-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    .pill-blue {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+
+    .pill-green {
+      background: var(--ok-soft);
+      color: var(--ok);
+      border: 1px solid var(--ok-border);
+    }
+
+    .hub-title {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .hub-desc {
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .hub-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .hub-progress {
+      color: var(--ink-muted);
+    }
+
+    .hub-open {
+      color: var(--accent);
+    }
+
+    .tip {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    .tip strong {
+      color: var(--ink);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="badge">Пачка 1 · Работа с телефона</div>
+      <h1>Базы для рассылки</h1>
+      <p>Выбирай список, копируй текст в одно нажатие и сразу переходи в Telegram. Статусы и заметки сохраняются прямо на телефоне.</p>
+    </header>
+
+    <div class="grid">
+      <a class="hub-card" href="kompanii.html">
+        <div class="hub-top">
+          <span class="pill pill-blue">14 компаний Екб</span>
+          <span class="pill pill-green">10 с Telegram · 7 явных багов</span>
+        </div>
+        <div class="hub-title">Компании Екатеринбурга из Директа</div>
+        <div class="hub-desc">Местные компании с высоким чеком: готовые сообщения, кликабельные телефоны, Telegram/WhatsApp и жёлтая шпаргалка для 1-мин видео.</div>
+        <div class="hub-foot">
+          <span class="hub-progress" id="prog-comp">Отправлено: 0 из 14</span>
+          <span class="hub-open">Открыть →</span>
+        </div>
+      </a>
+
+      <a class="hub-card" href="direktologi.html">
+        <div class="hub-top">
+          <span class="pill pill-blue">15 директологов</span>
+          <span class="pill pill-green">8 Екб · 7 каналы и РФ</span>
+        </div>
+        <div class="hub-title">Партнёры-директологи по Яндекс Директу</div>
+        <div class="hub-desc">Живые специалисты с проверенными Telegram-никами и готовыми заходами с привязкой к @sasha_dev_ekb.</div>
+        <div class="hub-foot">
+          <span class="hub-progress" id="prog-dir">Написал: 0 из 15</span>
+          <span class="hub-open">Открыть →</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="tip">
+      <strong>Совет для iPhone:</strong> нажми внизу «Поделиться» → «На экран «Домой»», и эта страница откроется как обычное приложение в один тап.
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      try {
+        var cState = JSON.parse(localStorage.getItem("vibe_ekb_audits_pack1_2026") || "{}");
+        var cSent = 0;
+        Object.keys(cState).forEach(function (k) {
+          var st = cState[k] && cState[k].status;
+          if (st === "sent" || st === "video" || st === "meet") cSent++;
+        });
+        document.getElementById("prog-comp").textContent = "Отправлено: " + cSent + " из 14";
+      } catch (e) {}
+
+      try {
+        var pState = JSON.parse(localStorage.getItem("vibe_partners_pack1_2026") || "{}");
+        var pSent = 0;
+        Object.keys(pState).forEach(function (k) {
+          var st = pState[k] && pState[k].status;
+          if (st === "sent" || st === "replied" || st === "call") pSent++;
+        });
+        document.getElementById("prog-dir").textContent = "Написал: " + pSent + " из 15";
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>

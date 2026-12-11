@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#17181C">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Компании Екб из Яндекс Директа — пачка 1 (14 компаний)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F5F4F0;
+      --surface: #FFFFFF;
+      --surface-soft: #FAF9F6;
+      --ink: #17181C;
+      --ink-muted: #525660;
+      --ink-faint: #7B808C;
+      --border: #E5E3DC;
+      --border-strong: #D4D1C7;
+      --accent: #1E40AF;
+      --accent-soft: #EFF4FF;
+      --accent-border: #C7D7FE;
+      --ok: #15803D;
+      --ok-soft: #F0FDF4;
+      --ok-border: #BBF7D0;
+      --warn: #B45309;
+      --warn-soft: #FFFBEB;
+      --warn-border: #FDE68A;
+      --danger: #B91C1C;
+      --danger-soft: #FEF2F2;
+      --danger-border: #FECACA;
+      --radius: 14px;
+      --radius-sm: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-style: normal;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: "Golos Text", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(245, 244, 240, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .top-nav-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      gap: 8px;
+    }
+
+    .nav-tab {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      text-align: center;
+      touch-action: manipulation;
+    }
+
+    .nav-tab.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 20px 20px 80px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .hero {
+      background: var(--ink);
+      color: #FFFFFF;
+      border-radius: var(--radius);
+      padding: 26px 28px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.12);
+      color: #F3F4F6;
+    }
+
+    .badge-blue {
+      background: #2563EB;
+      color: #FFFFFF;
+    }
+
+    .hero h1 {
+      font-size: 27px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #D1D5DB;
+      max-width: 780px;
+      margin-bottom: 20px;
+      font-size: 15px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .stat {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+
+    .stat-val {
+      font-size: 22px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .stat-label {
+      font-size: 12.5px;
+      color: #9CA3AF;
+    }
+
+    .guide {
+      background: var(--ok-soft);
+      border: 1px solid var(--ok-border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      color: #14532D;
+      font-size: 14.5px;
+    }
+
+    .guide strong {
+      color: #052E16;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      min-height: 40px;
+      padding: 8px 13px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .btn-report {
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .btn-report:hover {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .btn-report.copied {
+      background: var(--ok);
+      border-color: var(--ok);
+      color: #FFFFFF;
+    }
+
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .card.status-sent {
+      border-left: 4px solid var(--accent);
+    }
+
+    .card.status-video,
+    .card.status-meet {
+      border-left: 4px solid var(--ok);
+    }
+
+    .card.status-skip {
+      opacity: 0.6;
+    }
+
+    .card-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+
+    .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--ink-muted);
+      font-size: 12.5px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .name {
+      font-size: 17.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .pill-niche {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+
+    .pill-hot {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border: 1px solid var(--danger-border);
+    }
+
+    .pill-check {
+      background: var(--bg);
+      color: var(--ink-muted);
+      border: 1px solid var(--border);
+    }
+
+    .meta {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      overflow-wrap: anywhere;
+    }
+
+    .meta a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .meta a:hover {
+      text-decoration: underline;
+    }
+
+    .status-select {
+      min-height: 40px;
+      padding: 7px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .audit-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .audit-box {
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 13.5px;
+    }
+
+    .audit-bugs {
+      background: var(--danger-soft);
+      border: 1px solid var(--danger-border);
+      color: #7F1D1D;
+    }
+
+    .audit-video {
+      background: var(--warn-soft);
+      border: 1px solid var(--warn-border);
+      color: #78350F;
+    }
+
+    .audit-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 5px;
+    }
+
+    .msg-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font-size: 14.5px;
+      color: var(--ink);
+      line-height: 1.55;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .btn-tg {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      touch-action: manipulation;
+    }
+
+    .btn-tg:hover {
+      background: #1D3A99;
+    }
+
+    .btn-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--ok);
+      background: var(--ok);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      touch-action: manipulation;
+    }
+
+    .btn-wa:hover {
+      background: #166534;
+    }
+
+    .btn-call {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      touch-action: manipulation;
+    }
+
+    .btn-sec {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .btn-sec:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-sec.copied {
+      background: var(--ok);
+      border-color: var(--ok);
+      color: #FFFFFF;
+    }
+
+    .note-input {
+      flex: 1;
+      min-width: 190px;
+      min-height: 44px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    .note-input:focus {
+      outline: none;
+      border-color: var(--accent);
+      background: #FFFFFF;
+    }
+
+    @media (max-width: 760px) {
+      .top-nav-inner {
+        padding: 8px 12px;
+      }
+      .nav-tab {
+        font-size: 13px;
+        padding: 8px 8px;
+      }
+      .wrap {
+        padding: 12px 12px 64px;
+        gap: 14px;
+      }
+      .hero {
+        padding: 18px 16px;
+      }
+      .hero h1 {
+        font-size: 22px;
+      }
+      .hero p {
+        font-size: 14px;
+        margin-bottom: 16px;
+      }
+      .stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .guide {
+        padding: 14px 15px;
+        font-size: 14px;
+      }
+      .toolbar {
+        padding: 12px;
+      }
+      .filters {
+        width: 100%;
+      }
+      .filter-btn {
+        flex: 1 1 auto;
+        font-size: 13px;
+        padding: 8px 10px;
+      }
+      .btn-report {
+        width: 100%;
+        min-height: 44px;
+      }
+      .audit-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .card {
+        padding: 16px 14px;
+      }
+      .status-select {
+        width: 100%;
+        min-height: 44px;
+        font-size: 16px;
+        padding: 10px 12px;
+      }
+      .msg-box {
+        padding: 12px 13px;
+        font-size: 14px;
+      }
+      .actions a,
+      .actions button {
+        flex: 1 1 calc(50% - 5px);
+        text-align: center;
+        padding: 10px 10px;
+      }
+      .note-input {
+        flex: 1 1 100%;
+        width: 100%;
+        min-width: 0;
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="top-nav" aria-label="Переключение списков">
+    <div class="top-nav-inner">
+      <a class="nav-tab active" href="kompanii.html">Компании Екб (14)</a>
+      <a class="nav-tab" href="direktologi.html">Директологи (15)</a>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-badges">
+        <span class="badge badge-blue">Шаг 2 · Компании Екб из Директа</span>
+        <span class="badge">Проверено на 375×812 в Chrome</span>
+        <span class="badge">11.12.2026</span>
+      </div>
+      <h1>Живые компании Екатеринбурга под разбор</h1>
+      <p>
+        14 местных компаний с высоким чеком (от 50 тыс. до 10 млн ₽), которые прямо сейчас платят за рекламу в Яндекс Директе. Каждый факт в текстах реально проверен на мобильной версии 375×812.
+      </p>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-val" id="st-total">14</div>
+          <div class="stat-label">Всего компаний</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val" id="st-sent">0</div>
+          <div class="stat-label">Отправил заход</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val" id="st-video">0</div>
+          <div class="stat-label">Скинул 1-мин видео</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val" id="st-meet">0</div>
+          <div class="stat-label">Встреча / созвон</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="guide">
+      <strong>Как работать без лишней траты времени:</strong> сначала отправляешь короткое человеческое сообщение (оно не выглядит как спам, потому что внутри точный факт про их сайт и готовность приехать на встречу в Екб). <strong>1-минутное видео с экрана телефона записываешь только тем, кто ответил «да, скидывайте»</strong> — прямо по жёлтой шпаргалке внутри карточки.
+    </div>
+
+    <div class="toolbar">
+      <div class="filters">
+        <button class="filter-btn active" type="button" data-filter="all">Все (14)</button>
+        <button class="filter-btn" type="button" data-filter="tg">Есть Telegram (10)</button>
+        <button class="filter-btn" type="button" data-filter="hot">Самые явные баги (7)</button>
+        <button class="filter-btn" type="button" data-filter="todo">Ещё не писал</button>
+      </div>
+      <button class="btn-report" type="button" id="copy-summary">Скопировать отчёт в чат</button>
+    </div>
+
+    <section class="list" id="cards"></section>
+  </div>
+
+  <script>
+    (function () {
+      var items = [
+        {
+          id: "c1",
+          hot: true,
+          niche: "Стройка домов",
+          check: "Чек 3–10 млн ₽",
+          name: "УЗТБ — Домокомплекты из теплоблока",
+          url: "https://stroy.uztb.su/",
+          query: "строительство домов под ключ екатеринбург",
+          tg: "https://t.me/Teploblokutb",
+          tgLabel: "@Teploblokutb",
+          wa: "",
+          phone: "+7 (950) 199-49-26",
+          bugs: "34 сломанных изображения прямо на главной странице, первый заголовок просто «Обратите внимание!», вместо расчёта стоимости дома — кнопка «В корзину» как в мелком магазине.",
+          video: "Открой stroy.uztb.su на телефоне → пролистай главную и покажи пустые рамки вместо фото (их 34) → покажи заголовок «Обратите внимание!» и кнопку «В корзину» → скажи, как быстрый каталог с калькулятором дома и заявкой в Telegram поднимает конверсию с Директа.",
+          msg: "Добрый день! Меня зовут Саша, я живу и работаю здесь в Екатеринбурге — помогаю местным компаниям делать современные сайты с калькуляторами, Telegram-боты и простые мини-CRM, чтобы платный трафик из рекламы не терялся.\n\nУвидел вашу рекламу в Яндексе по строительству домов, открыл stroy.uztb.su с телефона — и сразу бросились в глаза два момента: на главной не подгрузилось больше 30 картинок проектов, а вместо понятного расчёта стоимости дома стоит кнопка «В корзину». На чеке в миллионы рублей часть людей с рекламы из-за этого просто уходит.\n\nРаботаю официально как ИП по договору, могу спокойно подъехать к вам в офис в Екб или созвониться. Если актуально, запишу короткое 1-минутное видео прямо с экрана телефона и покажу эти места по делу — ни к чему не обязывает. Скинуть сюда?"
+        },
+        {
+          id: "c2",
+          hot: true,
+          niche: "Ремонт квартир",
+          check: "Чек 500 тыс. – 3 млн ₽",
+          name: "Компания «Всё Ровно» (600+ объектов Екб)",
+          url: "https://vse-rovno.ru/",
+          query: "ремонт квартир под ключ екатеринбург",
+          tg: "https://t.me/VseRovno96",
+          tgLabel: "@VseRovno96",
+          wa: "",
+          phone: "+7 (343) 271-88-22",
+          bugs: "На всём первом экране телефона (812px) вообще нет ни одной видимой кнопки расчёта сметы или заявки — человек приходит с платной рекламы и не видит следующего шага.",
+          video: "Открой vse-rovno.ru с телефона → задержись на первом экране и покажи, что кнопки расчёта или заявки вообще не видно без скролла → предложи компактный первый экран + быстрый калькулятор сметы с приходом заявки прямо в Telegram.",
+          msg: "Добрый день! Меня зовут Саша, я из Екатеринбурга — помогаю местным компаниям обновлять сайты, собирать калькуляторы смет, боты заявок и мини-CRM.\n\nУвидел вашу рекламу в Яндексе по ремонту квартир, открыл vse-rovno.ru с телефона: у вас сильный опыт (600+ объектов), но на первом экране смартфона вообще нет видимой кнопки расчёта стоимости или заявки. Часть людей с мобильного поиска просто закрывает страницу, не долистав вниз.\n\nРаботаю здесь же в Екб официально как ИП по договору, готов приехать на личную встречу или созвониться. Могу записать короткое видео на 1 минуту с экрана телефона и показать, что конкретно стоит поправить, чтобы доходило больше заявок. Скинуть сюда?"
+        },
+        {
+          id: "c3",
+          hot: true,
+          niche: "Кухни и мебель",
+          check: "Чек 150–800 тыс. ₽",
+          name: "Мебельная фабрика «Мирэлль»",
+          url: "https://mirell-fm.ru/",
+          query: "кухни на заказ екатеринбург",
+          tg: "https://t.me/Renata_mirell",
+          tgLabel: "@Renata_mirell",
+          wa: "",
+          phone: "+7 (996) 187-13-07",
+          bugs: "Больше 100 мелких текстовых элементов (<12px) на телефоне, тяжёлая страница (152 запроса, загрузка ~4 сек, 21 экран прокрутки) и нет онлайн-калькулятора расчёта кухни.",
+          video: "Открой mirell-fm.ru с телефона → покажи, как долго грузится и насколько мелкий шрифт в блоках → пролистай 3–4 экрана и отметь, что нет быстрого калькулятора по размерам/материалам, который собирает тёплые заявки.",
+          msg: "Добрый день! Меня зовут Саша, я из Екатеринбурга — помогаю местным компаниям делать быстрые сайты с калькуляторами, Telegram-боты и удобные мини-CRM.\n\nУвидел вашу рекламу в Яндексе по кухням на заказ, открыл mirell-fm.ru с телефона — заметил пару вещей, на которых теряется часть кликов из Директа: страница довольно тяжёлая (150+ загрузок и длинная прокрутка на 20+ экранов), много мелкого текста на смартфоне, и клиент не может сразу сам прикинуть стоимость кухни в простом калькуляторе.\n\nЯ живу в Екб, работаю официально как ИП по договору, открыт к личной встрече на производстве или в офисе. Если полезно — запишу 1-минутный разбор с экрана телефона, покажу конкретные точки роста. Скинуть сюда?"
+        },
+        {
+          id: "c4",
+          hot: true,
+          niche: "Ремонт квартир",
+          check: "Чек 500 тыс. – 3 млн ₽",
+          name: "СтандартСтрой96",
+          url: "https://standartstroy96.ru/",
+          query: "ремонт квартир под ключ екатеринбург",
+          tg: "https://t.me/StandartStroy96",
+          tgLabel: "@StandartStroy96",
+          wa: "",
+          phone: "+7 (343) 363-43-26",
+          bugs: "Полная загрузка на телефоне 5,7 секунды (187 запросов, один HTML весит 2 МБ!) и прокрутка на 25 экранов телефона — на мобильном интернете часть платного трафика отваливается до загрузки.",
+          video: "Открой standartstroy96.ru на телефоне с нуля → покажи задержку при загрузке и длину полотна (25 экранов) → объясни, что сайт на чистом коде открывается за 0,8 сек и сразу ведёт к расчёту сметы.",
+          msg: "Добрый день! Меня зовут Саша, я из Екатеринбурга — делаю для местных компаний быстрые сайты с калькуляторами, Telegram-боты и внутренние мини-CRM.\n\nУвидел вашу рекламу в Яндексе по ремонту квартир в Екб, проверил standartstroy96.ru на телефоне: страница подгружает почти 190 файлов и открывается около 5–6 секунд (а сама прокрутка растянута на 25 экранов). На мобильном интернете часть людей с платной рекламы просто не дожидается загрузки.\n\nРаботаю рядом в Екб, официально как ИП по договору — спокойно могу приехать на личную встречу или созвониться. Если интересно, запишу 1-минутное видео с экрана телефона и покажу, как ускорить сайт и поднять конверсию в заявки. Скинуть?"
+        },
+        {
+          id: "c5",
+          hot: true,
+          niche: "Стройка домов",
+          check: "Чек 2–8 млн ₽",
+          name: "Строительная компания ДОКА",
+          url: "https://doka.pro/",
+          query: "строительство домов под ключ екатеринбург",
+          tg: "https://t.me/Dokabani",
+          tgLabel: "@Dokabani",
+          wa: "https://wa.me/79645701085",
+          phone: "+7 (964) 570-10-85",
+          bugs: "На мобильной версии главный заголовок H1 стоит с опечаткой «ЗАЯВКАНА ПРОЕКТ», при открытии падают 2 ошибки скриптов (TypeError), загрузка 4,6 сек и нет калькулятора комплектации дома/бани.",
+          video: "Открой doka.pro на телефоне → покажи загрузку и отсутствие калькулятора комплектации дома → покажи, как можно сделать живой конфигуратор дома/бани (на сайте и в Telegram Mini App) с мгновенной отправкой сметы менеджеру.",
+          msg: "Добрый день! Меня зовут Саша, я из Екатеринбурга — помогаю строительным и производственным компаниям делать быстрые сайты, калькуляторы комплектации, Telegram-приложения и мини-CRM.\n\nУвидел вашу рекламу в Яндексе по модульным домам под ключ, посмотрел doka.pro с телефона: сайт грузится почти 5 секунд, на странице есть технические ошибки в скриптах и опечатка в главном заголовке, плюс клиенту не хватает простого калькулятора, чтобы самому собрать комплектацию дома и сразу оставить контакт.\n\nРаботаю здесь же в Екб официально как ИП по договору, готов к личной встрече или созвону. Могу записать короткое 1-минутное видео с экрана и показать, что можно улучшить. Скинуть сюда?"
+        },
+        {
+          id: "c6",
+          hot: true,
+          niche: "Стоматология",
+          check: "Чек 50–400 тыс. ₽",
+          name: "Сеть стоматологий «Гарант»",
+          url: "https://garant-stom.ru/",
+          query: "имплантация зубов екатеринбург",
+          tg: "",
+          tgLabel: "",
+          wa: "",
+          phone: "+7 (343) 363-04-27",
+          bugs: "Критично медленная загрузка мобильной версии — 31,6 секунды (214 запросов!!), нет калькулятора имплантации и нет быстрой записи через Telegram/WhatsApp в 1 клик.",
+          video: "Открой garant-stom.ru с телефона → покажи таймер загрузки (до 30 секунд!) и отсутствие кнопки записи в Telegram/WhatsApp → сразу покажи на экране твой готовый кейс стоматологии «Миллиметр» (загрузка <1 сек).",
+          msg: "Добрый день! Меня зовут Саша, я живу в Екатеринбурге — помогаю местным клиникам и компаниям делать быстрые сайты, онлайн-калькуляторы и боты записи.\n\nУвидел рекламу сети «Гарант» в Яндексе по имплантации зубов, открыл garant-stom.ru с телефона — сайт подгружает больше 200 файлов и полностью грузится почти 30 секунд, плюс нет быстрой записи в Telegram или WhatsApp в одно нажатие. В имплантации клики в Директе дорогие, и часть пациентов просто не дожидается открытия.\n\nЯ работаю в Екб официально как ИП по договору, могу приехать на личную встречу с руководителем или маркетологом и показать на примере готового проекта стоматологии, как это решить. Можно отправить вам короткий 1-минутный видео-разбор?"
+        },
+        {
+          id: "c7",
+          hot: true,
+          niche: "Детейлинг",
+          check: "Чек 50–180 тыс. ₽",
+          name: "Verve Detail (okleyka-ekb.ru)",
+          url: "https://okleyka-ekb.ru/",
+          query: "детейлинг оклейка пленкой екатеринбург",
+          tg: "https://t.me/Vervedetail",
+          tgLabel: "@Vervedetail",
+          wa: "",
+          phone: "+7 (977) 213-87-36",
+          bugs: "При открытии сайта падает синтаксическая ошибка JavaScript, на первом экране две дублирующиеся кнопки «Записаться по акции» подряд, и нет интерактивного калькулятора по классу авто и зонам оклейки.",
+          video: "Открой okleyka-ekb.ru с телефона → покажи дублирующиеся кнопки на первом экране и отсутствие калькулятора по зонам/классу авто → покажи, как клиент за 20 секунд выбирает «кроссовер + зоны риска» и заявка с расчётом сразу падает вам в Telegram.",
+          msg: "Добрый день! Меня зовут Саша, я из Екатеринбурга — помогаю местным студиям и компаниям делать быстрые сайты с калькуляторами, Telegram-боты записи и простые мини-CRM.\n\nУвидел вашу рекламу в Яндексе по оклейке авто плёнкой, открыл okleyka-ekb.ru с телефона: заметил, что на первом экране дублируются две одинаковые кнопки «Записаться по акции», в коде страницы есть ошибка скрипта, а человеку с рекламы не хватает простого калькулятора по классу машины и зонам оклейки.\n\nЯ сам в Екб, работаю официально как ИП по договору, могу приехать в студию познакомиться или созвониться. Если интересно — запишу 1-минутное видео с экрана и покажу, как можно увеличить число заявок с того же бюджета. Скинуть?"
+        },
+        {
+          id: "c8",
+          hot: false,
+          niche: "Кухни и мебель",
+          check: "Чек 600 тыс. – 2 млн ₽",
+          name: "FONDEM (премиум-кухни от 600 000 ₽)",
+          url: "https://fondem.ru/",
+          query: "кухни на заказ екатеринбург",
+          tg: "https://t.me/fondemru",
+          tgLabel: "@fondemru",
+          wa: "https://wa.me/79920004988",
+          phone: "+7 (992) 000-49-88",
+          bugs: "48 мелких текстовых элементов (<12px) на телефоне, прокрутка на 23 экрана и нет интерактивного конфигуратора проекта (при чеке от 600 тыс. ₽ клиенту важно легко выбрать формат и получить расчёт/КП).",
+          video: "Открой fondem.ru на телефоне → покажи мелкие подписи в мобильной версии и длинный скролл → расскажи про идею чистого конфигуратора проекта + автоматического генератора PDF-КП для менеджеров.",
+          msg: "Добрый день! Меня зовут Саша, я из Екатеринбурга — делаю для местных компаний современные сайты, интерактивные калькуляторы проектов, Telegram-приложения и генераторы коммерческих предложений.\n\nУвидел вашу рекламу в Яндексе по премиум-кухням, посмотрел fondem.ru с телефона: визуально проект сильный, но на смартфоне много мелкого текста (почти 50 блоков), длинная прокрутка на 23 экрана и нет простого конфигуратора, чтобы клиент с рекламы сам накидал параметры кухни перед общением с дизайнером.\n\nРаботаю в Екб официально как ИП по договору, готов встретиться лично в шоуруме или созвониться. Если полезно — могу скинуть короткий 1-минутный разбор с экрана телефона, без навязывания. Отправить?"
+        },
+        {
+          id: "c9",
+          hot: false,
+          niche: "Детейлинг",
+          check: "Чек 150–300 тыс. ₽",
+          name: "Студия DTL66 (плёнка от 229 990 ₽)",
+          url: "https://detail66.ru/",
+          query: "детейлинг оклейка пленкой екатеринбург",
+          tg: "https://t.me/detail66",
+          tgLabel: "@detail66",
+          wa: "https://wa.me/message/XJVN7AJQ6OKSB1",
+          phone: "+7 (343) 382-14-74",
+          bugs: "Сайт быстрый, но при чеке от 230 тыс. ₽ нет интерактивного калькулятора по классу автомобиля и зонам защиты — на первом экране только одна общая кнопка «Обсудить автомобиль».",
+          video: "Открой detail66.ru с телефона → похвали скорость загрузки (это сразу располагает!) → покажи, что человеку с рекламы не хватает быстрого калькулятора по маркам/зонам оклейки и Telegram Mini App с прайсом и записью.",
+          msg: "Добрый день! Меня зовут Саша, я из Екатеринбурга — помогаю местным компаниям делать интерактивные калькуляторы на сайт, Telegram-приложения и простые мини-CRM для заявок.\n\nУвидел вашу рекламу в Яндексе по оклейке плёнкой, открыл detail66.ru с телефона: сайт грузится очень бодро, но при чеке от 200+ тыс. ₽ человеку с рекламы часто проще сначала самому прикинуть цену по классу авто и зонам риска в калькуляторе, чем сразу писать «обсудить автомобиль». Такую штуку можно встроить прямо в текущий сайт или сделать в Telegram.\n\nЖиву в Екб, работаю официально как ИП по договору, могу подъехать в студию познакомиться. Если актуально — скину короткое 1-минутное видео с примером, как это работает на телефоне?"
+        },
+        {
+          id: "c10",
+          hot: false,
+          niche: "Детейлинг",
+          check: "Чек 50–250 тыс. ₽",
+          name: "11 Detailing Studio",
+          url: "https://11detailing.ru/",
+          query: "детейлинг оклейка пленкой екатеринбург",
+          tg: "https://t.me/Eleven_Detail",
+          tgLabel: "@Eleven_Detail",
+          wa: "https://wa.me/79090008969",
+          phone: "+7 (909) 000-89-69",
+          bugs: "43 мелких текстовых элемента (<12px) на телефоне, слипшийся главный заголовок H1 («ВРЕМЯМЕСТОСТАНДАРТ»), а на мобильной версии сайта нет прямой кнопки в Telegram (только WhatsApp), хотя у студии есть рабочий TG.",
+          video: "Открой 11detailing.ru на телефоне → покажи мелкие шрифты и то, что кнопка ведёт только в WhatsApp без Telegram (хотя TG у вас активный) → предложи аккуратную доработку мобилки и быструю заявку в TG.",
+          msg: "Добрый день! Меня зовут Саша, я из Екатеринбурга — помогаю местным компаниям дорабатывать сайты под телефоны, собирать калькуляторы, Telegram-боты и мини-CRM.\n\nУвидел вашу рекламу в Яндексе по детейлингу, открыл 11detailing.ru с телефона: заметил пару деталей, которые легко поправить — в мобильной версии много мелкого текста, заголовок склеивается без пробелов, а в кнопках связи на телефоне ведёт только на WhatsApp, хотя Telegram у вас рабочий (а в Екб сейчас половина клиентов пишет именно туда).\n\nРаботаю рядом в Екб официально как ИП по договору, открыт к личной встрече. Если интересно — запишу 1-минутный разбор с экрана телефона. Скинуть сюда?"
+        },
+        {
+          id: "c11",
+          hot: false,
+          niche: "Детейлинг",
+          check: "Чек 30–200 тыс. ₽",
+          name: "AAC Detailing (aac-dt.ru)",
+          url: "https://aac-dt.ru/",
+          query: "детейлинг оклейка пленкой екатеринбург",
+          tg: "https://t.me/+79220253744",
+          tgLabel: "TG +79220253744",
+          wa: "",
+          phone: "+7 (343) 241-01-03",
+          bugs: "На странице вообще отсутствует главный заголовок H1, загрузка 3,2 сек (131 ресурс) с ошибкой соединения ресурса; в рекламе обещают оклейку плёнкой, а заголовок вкладки сайта — «Керамические покрытия».",
+          video: "Открой aac-dt.ru на телефоне → покажи, что в рекламе запрос про оклейку плёнкой, а сайт открывается про керамические покрытия и без чёткого H1 → предложи отдельную быструю посадочную под оклейку с калькулятором.",
+          msg: "Добрый день! Меня зовут Саша, я из Екатеринбурга — помогаю местным компаниям делать быстрые сайты с калькуляторами, Telegram-боты и мини-CRM под рекламу.\n\nУвидел ваше объявление в Яндексе по оклейке авто плёнкой, открыл aac-dt.ru с телефона — заметил, что страница подгружает больше 130 файлов, на ней нет главного заголовка под оклейку (а в названии вообще стоят «Керамические покрытия»). Из-за такого расхождения с рекламой часть людей сразу возвращается в поиск.\n\nЖиву в Екб, работаю официально как ИП по договору, готов приехать на короткую встречу или созвониться. Если полезно — могу записать 1-минутное видео с экрана и показать, как это поправить. Скинуть?"
+        },
+        {
+          id: "c12",
+          hot: false,
+          niche: "Кухни и мебель",
+          check: "Чек 150–700 тыс. ₽",
+          name: "JAM Студия мебели",
+          url: "https://jamkuhni.ru/",
+          query: "кухни на заказ екатеринбург",
+          tg: "",
+          tgLabel: "",
+          wa: "https://wa.me/79221814052",
+          phone: "+7 (343) 361-40-52",
+          bugs: "180 мелких текстовых элементов (<12px) на экране смартфона, гигантское полотно на 30 экранов прокрутки, загрузка 4,1 сек (120 ресурсов) и нет кнопки связи через Telegram (только WhatsApp и телефон).",
+          video: "Открой jamkuhni.ru на телефоне → покажи длинный скролл (30 экранов) и мелкий текст → покажи отсутствие кнопки Telegram, куда сейчас удобно писать половине клиентов.",
+          msg: "Добрый день! Меня зовут Саша, я из Екатеринбурга — помогаю местным мебельным студиям и компаниям делать быстрые сайты с калькуляторами, Telegram-боты и мини-CRM.\n\nУвидел вашу рекламу в Яндексе по кухням на заказ, открыл jamkuhni.ru с телефона: страница грузится около 4 секунд и растянута почти на 30 экранов, много мелких подписей, которые тяжело читать со смартфона, и нет прямой кнопки написать в Telegram (только WhatsApp и звонок).\n\nРаботаю здесь же в Екб официально как ИП по договору, спокойно могу подъехать в салон на короткую встречу или созвониться. Если актуально — запишу 1-минутное видео с экрана и покажу эти места. Скинуть сюда?"
+        },
+        {
+          id: "c13",
+          hot: false,
+          niche: "Кухни и мебель",
+          check: "Чек 100–500 тыс. ₽",
+          name: "КупеУрал (шкафы и кухни Екб)",
+          url: "https://www.kupeural.ru/",
+          query: "кухни на заказ екатеринбург",
+          tg: "",
+          tgLabel: "",
+          wa: "",
+          phone: "+7 (999) 922-52-25",
+          bugs: "Страница на 28 экранов, на первом экране телефона только пункты меню («О компании», «Каталог») без единой кнопки расчёта или замера, нет кнопок Telegram/WhatsApp, в консоли ошибка 404.",
+          video: "Открой kupeural.ru на телефоне → покажи, что на первом экране нет кнопки расчёта/замера и нет мессенджеров (TG/WhatsApp) → покажи, как простой калькулятор и кнопка в Telegram сразу поднимают конверсию с Директа.",
+          msg: "Добрый день! Меня зовут Саша, я из Екатеринбурга — делаю для местных компаний быстрые сайты с калькуляторами, Telegram-боты и простые мини-CRM.\n\nУвидел вашу рекламу в Яндексе по кухням на заказ, открыл kupeural.ru с телефона: на первом экране смартфона видны только разделы меню, без кнопки расчёта или вызова замерщика, плюс на сайте нет быстрых кнопок написать в Telegram или WhatsApp (многим проще написать, чем звонить).\n\nРаботаю в Екб официально как ИП по договору, готов приехать на личную встречу или созвониться. Если интересно — могу отправить короткий 1-минутный видео-разбор прямо с экрана телефона. Подскажите, куда удобнее скинуть?"
+        },
+        {
+          id: "c14",
+          hot: false,
+          niche: "Стоматология",
+          check: "Чек 50–350 тыс. ₽",
+          name: "Клиника «CLEVER DENT»",
+          url: "https://stom-kleverdent.ru/",
+          query: "имплантация зубов екатеринбург",
+          tg: "",
+          tgLabel: "",
+          wa: "",
+          phone: "+7 (343) 386-55-00",
+          bugs: "Загрузка мобильной версии 3,5 сек (104 ресурса, 835 КБ HTML), нет кнопок быстрой записи через Telegram/WhatsApp в 1 клик (только звонок и форма). Есть готовый сильный кейс стоматологии «Миллиметр».",
+          video: "Открой stom-kleverdent.ru на телефоне → покажи, что записаться в Telegram/WhatsApp в 1 клик нельзя → покажи свой готовый кейс стоматологии «Миллиметр» и Telegram-бот записи.",
+          msg: "Добрый день! Меня зовут Саша, я из Екатеринбурга — помогаю местным клиникам делать быстрые сайты, боты записи в Telegram и удобные мини-CRM.\n\nУвидел вашу рекламу в Яндексе по имплантации зубов, открыл stom-kleverdent.ru с телефона: сайт грузит больше 100 файлов (около 3,5 секунд на мобильном) и на нём нет быстрой записи через Telegram или WhatsApp — только звонок и форма, хотя многим пациентам проще сначала задать вопрос в мессенджере.\n\nЯ работаю в Екб официально как ИП по договору, у меня уже есть готовый пример современного сайта для стоматологии — могу приехать в клинику показать вживую или скинуть короткое 1-минутное видео. Интересно посмотреть?"
+        }
+      ];
+
+      var STORAGE_KEY = "vibe_ekb_audits_pack1_2026";
+      var state = {};
+      try {
+        state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      } catch (e) {}
+
+      function save() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      function phoneToHref(phone) {
+        return "tel:" + phone.replace(/[^\d+]/g, "");
+      }
+
+      function copyText(text, btn) {
+        function done() {
+          var old = btn.getAttribute("data-label") || btn.textContent;
+          btn.setAttribute("data-label", old);
+          btn.textContent = "Скопировано ✓";
+          btn.classList.add("copied");
+          setTimeout(function () {
+            btn.textContent = old;
+            btn.classList.remove("copied");
+          }, 1600);
+        }
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(done).catch(fallback);
+        } else {
+          fallback();
+        }
+        function fallback() {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.top = "0";
+          ta.style.left = "-9999px";
+          document.body.appendChild(ta);
+          ta.focus();
+          ta.select();
+          ta.setSelectionRange(0, 99999);
+          try { document.execCommand("copy"); done(); } catch (e) {}
+          document.body.removeChild(ta);
+        }
+      }
+
+      var currentFilter = "all";
+
+      function updateStats() {
+        var sent = 0, video = 0, meet = 0;
+        items.forEach(function (c) {
+          var st = (state[c.id] && state[c.id].status) || "new";
+          if (st === "sent" || st === "video" || st === "meet") sent++;
+          if (st === "video" || st === "meet") video++;
+          if (st === "meet") meet++;
+        });
+        document.getElementById("st-sent").textContent = sent;
+        document.getElementById("st-video").textContent = video;
+        document.getElementById("st-meet").textContent = meet;
+      }
+
+      function render() {
+        var root = document.getElementById("cards");
+        root.innerHTML = "";
+        items.forEach(function (c, idx) {
+          var entry = state[c.id] || { status: "new", note: "" };
+          if (currentFilter === "tg" && !c.tg) return;
+          if (currentFilter === "hot" && !c.hot) return;
+          if (currentFilter === "todo" && entry.status !== "new") return;
+
+          var card = document.createElement("article");
+          card.className = "card status-" + entry.status;
+
+          var btns = '<button class="btn-sec" type="button" data-copy="' + c.id + '">Скопировать текст</button>';
+          if (c.tg) {
+            btns += '<a class="btn-tg" href="' + c.tg + '" target="_blank" rel="noopener">Telegram (' + c.tgLabel + ')</a>';
+          }
+          if (c.wa) {
+            btns += '<a class="btn-wa" href="' + c.wa + '" target="_blank" rel="noopener">WhatsApp</a>';
+          }
+          if (!c.tg && !c.wa && c.phone) {
+            btns += '<a class="btn-call" href="' + phoneToHref(c.phone) + '">Позвонить</a>';
+          }
+          btns += '<a class="btn-sec" href="' + c.url + '" target="_blank" rel="noopener">Открыть сайт</a>';
+
+          card.innerHTML =
+            '<div class="card-top">' +
+              '<div>' +
+                '<div class="title-row">' +
+                  '<span class="num">' + (idx + 1) + '</span>' +
+                  '<span class="name">' + c.name + '</span>' +
+                  '<span class="pill pill-niche">' + c.niche + '</span>' +
+                  '<span class="pill pill-check">' + c.check + '</span>' +
+                  (c.hot ? '<span class="pill pill-hot">Явные баги</span>' : '') +
+                '</div>' +
+                '<div class="meta">Директ по запросу «' + c.query + '» · Тел: <a href="' + phoneToHref(c.phone) + '">' + c.phone + '</a> · <a href="' + c.url + '" target="_blank" rel="noopener">' + c.url.replace(/^https?:\/\//, '') + '</a></div>' +
+              '</div>' +
+              '<select class="status-select" data-id="' + c.id + '">' +
+                '<option value="new"' + (entry.status === "new" ? " selected" : "") + '>Не писал</option>' +
+                '<option value="sent"' + (entry.status === "sent" ? " selected" : "") + '>Отправил заход</option>' +
+                '<option value="video"' + (entry.status === "video" ? " selected" : "") + '>Скинул 1-мин видео</option>' +
+                '<option value="meet"' + (entry.status === "meet" ? " selected" : "") + '>Встреча / созвон</option>' +
+                '<option value="skip"' + (entry.status === "skip" ? " selected" : "") + '>Мимо</option>' +
+              '</select>' +
+            '</div>' +
+            '<div class="audit-grid">' +
+              '<div class="audit-box audit-bugs">' +
+                '<div class="audit-label">Проверено на 375×812 (факты)</div>' +
+                '<div>' + c.bugs + '</div>' +
+              '</div>' +
+              '<div class="audit-box audit-video">' +
+                '<div class="audit-label">Шпаргалка для 1-мин видео (если ответят «да»)</div>' +
+                '<div>' + c.video + '</div>' +
+              '</div>' +
+            '</div>' +
+            '<div class="msg-box" id="msg-' + c.id + '"></div>' +
+            '<div class="actions">' +
+              btns +
+              '<input class="note-input" type="text" data-note="' + c.id + '" placeholder="Заметка (кто ответил, когда встреча...)" value="">' +
+            '</div>';
+
+          card.querySelector("#msg-" + c.id).textContent = c.msg;
+          card.querySelector("[data-note='" + c.id + "']").value = entry.note || "";
+
+          card.querySelector(".status-select").addEventListener("change", function (e) {
+            state[c.id] = Object.assign({ status: "new", note: "" }, state[c.id], { status: e.target.value });
+            save();
+            updateStats();
+            render();
+          });
+
+          card.querySelector("[data-note='" + c.id + "']").addEventListener("input", function (e) {
+            state[c.id] = Object.assign({ status: "new", note: "" }, state[c.id], { note: e.target.value });
+            save();
+          });
+
+          card.querySelector("[data-copy='" + c.id + "']").addEventListener("click", function () {
+            copyText(c.msg, this);
+          });
+
+          root.appendChild(card);
+        });
+        updateStats();
+      }
+
+      document.querySelectorAll(".filter-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.querySelectorAll(".filter-btn").forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          currentFilter = btn.getAttribute("data-filter");
+          render();
+        });
+      });
+
+      document.getElementById("copy-summary").addEventListener("click", function () {
+        var sent = [], video = [], meet = [];
+        items.forEach(function (c) {
+          var st = (state[c.id] && state[c.id].status) || "new";
+          var note = (state[c.id] && state[c.id].note) ? " (" + state[c.id].note + ")" : "";
+          if (st === "sent") sent.push(c.name + note);
+          if (st === "video") video.push(c.name + note);
+          if (st === "meet") meet.push(c.name + note);
+        });
+        var text = [
+          "Итоги по компаниям Екб из Директа (пачка 1):",
+          "• Отправил заход: " + (sent.length + video.length + meet.length) + " из " + items.length,
+          "• Скинул 1-мин видео: " + (video.length + meet.length),
+          "• Встреча / созвон: " + meet.length,
+          video.length ? "\nЗапросили видео:\n- " + video.join("\n- ") : "",
+          meet.length ? "\nВстречи / созвоны:\n- " + meet.join("\n- ") : ""
+        ].filter(Boolean).join("\n");
+        copyText(text, this);
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

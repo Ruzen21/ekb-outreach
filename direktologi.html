@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#17181C">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Партнёры-директологи — пачка 1 (15 контактов)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F5F4F0;
+      --surface: #FFFFFF;
+      --surface-soft: #FAF9F6;
+      --ink: #17181C;
+      --ink-muted: #525660;
+      --ink-faint: #7B808C;
+      --border: #E5E3DC;
+      --border-strong: #D4D1C7;
+      --accent: #1E40AF;
+      --accent-soft: #EFF4FF;
+      --accent-border: #C7D7FE;
+      --ok: #15803D;
+      --ok-soft: #F0FDF4;
+      --ok-border: #BBF7D0;
+      --warn: #B45309;
+      --warn-soft: #FFFBEB;
+      --warn-border: #FDE68A;
+      --radius: 14px;
+      --radius-sm: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-style: normal;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: "Golos Text", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(245, 244, 240, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .top-nav-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      gap: 8px;
+    }
+
+    .nav-tab {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      text-align: center;
+      touch-action: manipulation;
+    }
+
+    .nav-tab.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 20px 20px 80px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .hero {
+      background: var(--ink);
+      color: #FFFFFF;
+      border-radius: var(--radius);
+      padding: 26px 28px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.12);
+      color: #F3F4F6;
+    }
+
+    .badge-blue {
+      background: #2563EB;
+      color: #FFFFFF;
+    }
+
+    .hero h1 {
+      font-size: 27px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #D1D5DB;
+      max-width: 740px;
+      margin-bottom: 20px;
+      font-size: 15px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .stat {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+
+    .stat-val {
+      font-size: 22px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .stat-label {
+      font-size: 12.5px;
+      color: #9CA3AF;
+    }
+
+    .notice {
+      background: var(--warn-soft);
+      border: 1px solid var(--warn-border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      color: #78350F;
+      font-size: 14.5px;
+    }
+
+    .notice strong {
+      color: #451A03;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .btn-report {
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .btn-report:hover {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .btn-report.copied {
+      background: var(--ok);
+      border-color: var(--ok);
+      color: #FFFFFF;
+    }
+
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: border-color 0.15s ease;
+    }
+
+    .card.status-sent {
+      border-left: 4px solid var(--accent);
+    }
+
+    .card.status-replied,
+    .card.status-call {
+      border-left: 4px solid var(--ok);
+    }
+
+    .card.status-skip {
+      opacity: 0.62;
+    }
+
+    .card-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .card-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .card-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--ink-muted);
+      font-size: 12.5px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .card-name {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .pill-ekb {
+      background: var(--ok-soft);
+      color: var(--ok);
+      border: 1px solid var(--ok-border);
+    }
+
+    .pill-rf {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+
+    .card-meta {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      overflow-wrap: anywhere;
+    }
+
+    .card-meta a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .card-meta a:hover {
+      text-decoration: underline;
+    }
+
+    .status-select {
+      min-height: 40px;
+      padding: 7px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .msg-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font-size: 14.5px;
+      color: var(--ink);
+      line-height: 1.55;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 10px 15px;
+      border-radius: 10px;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .btn-primary:hover {
+      background: #1D3A99;
+    }
+
+    .btn-copy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 15px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .btn-copy:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-copy.copied {
+      background: var(--ok);
+      border-color: var(--ok);
+      color: #FFFFFF;
+    }
+
+    .note-input {
+      flex: 1;
+      min-width: 200px;
+      min-height: 44px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    .note-input:focus {
+      outline: none;
+      border-color: var(--accent);
+      background: #FFFFFF;
+    }
+
+    @media (max-width: 720px) {
+      .top-nav-inner {
+        padding: 8px 12px;
+      }
+      .nav-tab {
+        font-size: 13px;
+        padding: 8px 8px;
+      }
+      .wrap {
+        padding: 12px 12px 64px;
+        gap: 14px;
+      }
+      .hero {
+        padding: 18px 16px;
+      }
+      .hero h1 {
+        font-size: 22px;
+      }
+      .hero p {
+        font-size: 14px;
+        margin-bottom: 16px;
+      }
+      .stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .notice {
+        padding: 14px 15px;
+        font-size: 14px;
+      }
+      .toolbar {
+        padding: 12px;
+      }
+      .filters {
+        width: 100%;
+      }
+      .filter-btn {
+        flex: 1 1 auto;
+        font-size: 13px;
+        padding: 8px 10px;
+      }
+      .btn-report {
+        width: 100%;
+        min-height: 44px;
+      }
+      .card {
+        padding: 16px 14px;
+      }
+      .status-select {
+        width: 100%;
+        min-height: 44px;
+        font-size: 16px;
+        padding: 10px 12px;
+      }
+      .msg-box {
+        padding: 12px 13px;
+        font-size: 14px;
+      }
+      .card-actions .btn-copy,
+      .card-actions .btn-primary {
+        flex: 1 1 calc(50% - 5px);
+        width: 100%;
+        font-size: 14px;
+        padding: 10px 12px;
+      }
+      .note-input {
+        flex: 1 1 100%;
+        width: 100%;
+        min-width: 0;
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="top-nav" aria-label="Переключение списков">
+    <div class="top-nav-inner">
+      <a class="nav-tab" href="kompanii.html">Компании Екб (14)</a>
+      <a class="nav-tab active" href="direktologi.html">Директологи (15)</a>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-badges">
+        <span class="badge badge-blue">Шаг 4 · Канал №1</span>
+        <span class="badge">15 живых контактов</span>
+        <span class="badge">11.12.2026</span>
+      </div>
+      <h1>Партнёры-директологи: первая пачка</h1>
+      <p>
+        8 частных директологов из Екатеринбурга и 7 практиков с Telegram-каналами по РФ. В каждом сообщении уже вшита привязка к специалисту, твоя витрина @sasha_dev_ekb и Mini App.
+      </p>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-val" id="st-total">15</div>
+          <div class="stat-label">Всего контактов</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val" id="st-sent">0</div>
+          <div class="stat-label">Написал</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val" id="st-replied">0</div>
+          <div class="stat-label">Ответили</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val" id="st-call">0</div>
+          <div class="stat-label">Созвон / в работе</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="notice">
+      <strong>Правило безопасности Telegram:</strong> пиши по 5–7 сообщений в день с паузой 3–5 минут между новыми диалогами, чтобы не словить ограничение на <strong>@eastwave_shop</strong>. Если человек ответил «интересно» или спросил про цены — сразу предлагай 10-минутный созвон сегодня или завтра.
+    </div>
+
+    <div class="toolbar">
+      <div class="filters">
+        <button class="filter-btn active" type="button" data-filter="all">Все (15)</button>
+        <button class="filter-btn" type="button" data-filter="ekb">Екатеринбург (8)</button>
+        <button class="filter-btn" type="button" data-filter="rf">Каналы и РФ (7)</button>
+        <button class="filter-btn" type="button" data-filter="todo">Ещё не писал</button>
+      </div>
+      <button class="btn-report" type="button" id="copy-summary">Скопировать отчёт в чат</button>
+    </div>
+
+    <section class="list" id="cards"></section>
+  </div>
+
+  <script>
+    (function () {
+      var contacts = [
+        {
+          id: "p1",
+          group: "ekb",
+          name: "Илья Маненков",
+          tag: "Екатеринбург",
+          tg: "manenkovpromarketing",
+          site: "https://directologmanenkov.ru/",
+          info: "Яндекс Директ для B2B, e-commerce и услуг, оптимизация CPL и продаж",
+          msg: "Илья, привет! Нашёл твой сайт по Директу в Екб, круто, что работаешь с B2B и CPL. Я Саша, тоже из Екатеринбурга — делаю быстрые сайты с калькуляторами, Telegram-боты и Mini Apps на чистом коде (без конструкторов, работаю официально как ИП).\n\nЗнаю, что к директологам часто приходят клиенты с кривым сайтом, куда жалко лить трафик. Ищу 2–3 сильных специалистов из Екб в партнёры: могу за 2–5 дней собирать посадочные, калькуляторы или ботов под твои кампании — за фикс или с твоей комиссией 15–20%.\n\nПримеры работ и живой Mini App-калькулятор закрепил тут: https://t.me/sasha_dev_ekb . Актуально иметь под рукой быстрого разработчика на такие задачи?"
+        },
+        {
+          id: "p2",
+          group: "ekb",
+          name: "Владимир Микушин",
+          tag: "Екатеринбург",
+          tg: "VladimirMikushin",
+          site: "https://mikushin.com/yandex-direct",
+          info: "Настройка Яндекс Директ в Екб от 30 000 ₽, работа в режиме эксперта",
+          msg: "Владимир, привет! Увидел твой сайт по настройке Директа в Екатеринбурге. Я Саша, тоже из Екб — делаю быстрые сайты с калькуляторами, Telegram-боты и Mini Apps на чистом коде (работаю официально как ИП по договору).\n\nЕсли к тебе заходят клиенты с хорошим бюджетом на рекламу, но со старым или неудобным сайтом, могу быстро (за 2–5 дней) закрывать разработку посадочной, квиза или бота под твой трафик — за фикс или с партнёрской комиссией 15–20%.\n\nПосмотреть примеры и живой Mini App можно тут: https://t.me/sasha_dev_ekb . Будет полезно познакомиться на 10 минут и держать контакт под рукой?"
+        },
+        {
+          id: "p3",
+          group: "ekb",
+          name: "Сергей Щигарцов",
+          tag: "Екатеринбург",
+          tg: "sergey_shchigartsov",
+          site: "https://sergey-shchigartsov.ru/context-ekaterinburg/",
+          info: "Частный директолог в Екб, фокус на ROI и продажи",
+          msg: "Сергей, привет! Нашёл тебя по настройке Директа в Екатеринбурге. Я Саша, тоже из Екб — делаю быстрые сайты с калькуляторами, Telegram-боты и Mini Apps на чистом коде (работаю официально как ИП).\n\nИщу пару надёжных директологов в партнёры: когда у клиента слабый сайт и трафик сливается, могу за 2–5 дней собрать конверсионную посадочную, калькулятор или бота заявок в TG. По деньгам — либо фикс под тебя, либо твои 15–20% с оплаты клиента.\n\nПримеры работ и живой Mini App здесь: https://t.me/sasha_dev_ekb . Актуально иметь такого разработчика в контактах?"
+        },
+        {
+          id: "p4",
+          group: "ekb",
+          name: "Павел Павлюченков",
+          tag: "Екатеринбург",
+          tg: "reklama_dir",
+          site: "https://marketolog-directolog.ru/directolog-ekaterinburg",
+          info: "Частный директолог и интернет-маркетолог в Екб",
+          msg: "Павел, привет! Увидел твой сайт по контекстной рекламе в Екатеринбурге. Я Саша, тоже из Екб — делаю сайты с калькуляторами, Telegram-боты и Mini Apps на чистом коде (быстрая загрузка, без конструкторов, работаю по ИП).\n\nЗнаю, что часто запуск тормозится из-за слабого сайта клиента. Ищу 2–3 директологов в партнёры: могу за 2–5 дней собирать посадочные, квизы или ботов под твои кампании — за фикс или с комиссией 15–20%.\n\nРаботы и живой Mini App выложил тут: https://t.me/sasha_dev_ekb . Давай созвонимся на 10 минут познакомиться, если такое направление бывает нужно?"
+        },
+        {
+          id: "p5",
+          group: "ekb",
+          name: "Юдин (ay-ready.ru)",
+          tag: "Екатеринбург",
+          tg: "yudin_pro_direct",
+          site: "https://ay-ready.ru/nastrojka-yandeks-direkt-v-ekb/",
+          info: "Частный специалист по Яндекс Директ в Екб под ключ",
+          msg: "Привет! Нашёл твой сайт по настройке Директа в Екб. Я Саша, тоже из Екатеринбурга — делаю быстрые сайты с калькуляторами, Telegram-боты и Mini Apps на чистом коде (работаю официально как ИП).\n\nЕсли приходят клиенты, которым перед запуском трафика нужно быстро переделать сайт, добавить калькулятор или прикрутить бота заявок — могу брать это на себя за 2–5 дней. Работаю за фикс или с твоей комиссией 15–20%.\n\nПримеры работ и живой Mini App собрал в канале: https://t.me/sasha_dev_ekb . Бывают у тебя такие запросы от клиентов?"
+        },
+        {
+          id: "p6",
+          group: "ekb",
+          name: "Евгений (SEO и Директ Екб)",
+          tag: "Екатеринбург",
+          tg: "EugeneS88",
+          site: "https://seo-prodvizhenie-saytov-ekb.ru/kontekstnaya-reklama-v-yandeks-i-google",
+          info: "Частный директолог и SEO-специалист в Екатеринбурге",
+          msg: "Евгений, привет! Нашёл твой сайт по контексту и SEO в Екатеринбурге. Я Саша, тоже из Екб — делаю быстрые сайты на чистом коде (грузятся мгновенно, без лишнего кода конструкторов), калькуляторы, Telegram-боты и Mini Apps. Работаю официально как ИП.\n\nИщу пару специалистов по трафику в партнёры: могу быстро (за 2–5 дней) собирать посадочные, дорабатывать мобильную версию или делать ботов под твоих клиентов — за фикс или с комиссией 15–20%.\n\nПосмотреть примеры можно тут: https://t.me/sasha_dev_ekb . Актуально держать меня в контактах под такие задачи?"
+        },
+        {
+          id: "p7",
+          group: "ekb",
+          name: "Directek (лидогенерация Екб)",
+          tag: "Екатеринбург",
+          tg: "directek",
+          site: "https://directek.ru/",
+          info: "Частный директолог в Екб, лидогенерация с оплатой за результат",
+          msg: "Привет! Увидел твой сайт по Директу и лидогенерации в Екб. Раз работаешь за результат, конверсия сайта у клиента для тебя критична. Я Саша, тоже из Екатеринбурга — делаю быстрые посадочные с калькуляторами, Telegram-боты и Mini Apps на чистом коде (ИП, договор).\n\nМогу за 2–5 дней собирать быстрые сайты или квиз-калькуляторы под твои рекламные кампании, чтобы заявки не терялись — за фикс или с комиссией 15–20%.\n\nПримеры работ и живой Mini App тут: https://t.me/sasha_dev_ekb . Если актуально — можем созвониться на 10 минут познакомиться?"
+        },
+        {
+          id: "p8",
+          group: "ekb",
+          name: "ST-Lead (Директ Екб)",
+          tag: "Екатеринбург",
+          tg: "stlead24",
+          site: "https://st-lead.ru/yandex-direct-ekaterinburg/",
+          info: "Частный директолог в Екатеринбурге",
+          msg: "Привет! Нашёл твой сайт по настройке Яндекс Директа в Екб. Я Саша, тоже из Екатеринбурга — собираю быстрые сайты с калькуляторами, Telegram-боты и Mini Apps на чистом коде (работаю официально как ИП).\n\nИщу 2–3 директологов в партнёры на случай, когда клиент приходит со слабым сайтом и нужно за 2–5 дней собрать нормальную посадочную или бота заявок. Работаю за фикс или с твоей комиссией 15–20%.\n\nПримеры работ и Mini App выложил тут: https://t.me/sasha_dev_ekb . Бывают у клиентов такие задачи?"
+        },
+        {
+          id: "p9",
+          group: "rf",
+          name: "Кирилл Христофоров",
+          tag: "Канал @cases_yandex",
+          tg: "adkirill",
+          site: "https://t.me/s/cases_yandex",
+          info: "Блог с кейсами по привлечению клиентов через Яндекс Директ",
+          msg: "Кирилл, привет! Заглянул в твой канал с кейсами по Директу. Я Саша, делаю быстрые сайты с калькуляторами, Telegram-боты и Mini Apps на чистом коде (без конструкторов, грузятся мгновенно, работаю официально как ИП).\n\nЗнаю, что часто заходят клиенты с сайтом, куда жалко лить трафик. Ищу 2–3 сильных директологов в партнёры: могу за 2–5 дней собирать посадочные, квизы или ботов под твои кампании — за фикс или с твоей комиссией 15–20%.\n\nПримеры работ и живой Mini App закрепил тут: https://t.me/sasha_dev_ekb . Актуально иметь под рукой такого разработчика?"
+        },
+        {
+          id: "p10",
+          group: "rf",
+          name: "Евгений Тасканов",
+          tag: "Канал @VashDirectolog",
+          tg: "EvgeniyTaskanov",
+          site: "https://t.me/s/VashDirectolog",
+          info: "17+ лет опыта, фокус на «лиды, а не клики», воронки и цифры",
+          msg: "Евгений, привет! Почитал твой канал «Ваш Директолог» — близок подход про реальные лиды и воронки, а не просто клики. Я Саша, делаю быстрые сайты с калькуляторами, Telegram-боты и Mini Apps на чистом коде (работаю официально как ИП).\n\nЕсли клиентам под твои воронки нужны быстрая посадочная, калькулятор стоимости или бот-перехватчик заявок в Telegram — могу закрывать разработку за 2–5 дней за фикс или с комиссией 15–20%.\n\nПримеры и живой Mini App здесь: https://t.me/sasha_dev_ekb . Будет полезно созвониться на 10 минут и познакомиться?"
+        },
+        {
+          id: "p11",
+          group: "rf",
+          name: "Антон Истомин",
+          tag: "Канал @directolog_yandexa",
+          tg: "ADSkiy_direct",
+          site: "https://t.me/s/directolog_yandexa",
+          info: "ADSкий Яндекс Директ (2.6K+ подписчиков), автоматизация и маркетинг",
+          msg: "Антон, привет! Увидел твой канал «ADSкий Яндекс Директ». Я Саша, делаю быстрые сайты с калькуляторами, Telegram-боты, Mini Apps и генераторы КП на чистом коде (работаю официально как ИП).\n\nИщу пару сильных практиков по Директу в партнёры: когда у клиента кривой сайт или нужен бот/квиз под трафик, могу собирать это за 2–5 дней — за фикс или с твоей комиссией 15–20%.\n\nПримеры работ и живой Mini App тут: https://t.me/sasha_dev_ekb . Актуально держать меня на связи под такие задачи?"
+        },
+        {
+          id: "p12",
+          group: "rf",
+          name: "Дмитрий Салко",
+          tag: "Канал @dmitrysalko",
+          tg: "diagrun",
+          site: "https://t.me/s/dmitrysalko",
+          info: "Директор агентства «Диагран», выполнение планов по заявкам",
+          msg: "Дмитрий, привет! Посмотрел твой канал «Точный рекламщик». Я Саша, делаю быстрые сайты с калькуляторами, Telegram-боты и Mini Apps на чистом коде (без конструкторов, работаю официально как ИП по договору).\n\nЕсли у вас в агентстве или у клиентов периодически горит сборка посадочной, квиза или бота под Директ — могу брать такие задачи на субподряд за 2–5 дней (за фикс или с комиссией 15–20%).\n\nПримеры и живой Mini App-калькулятор выложил тут: https://t.me/sasha_dev_ekb . Подходит такой формат для запасного технаря?"
+        },
+        {
+          id: "p13",
+          group: "rf",
+          name: "Алексей Полевский",
+          tag: "blog-directologa.ru",
+          tg: "Polevsky",
+          site: "https://blog-directologa.ru/",
+          info: "Авторский блог о Яндекс Директе, опыт с 2009 года",
+          msg: "Алексей, привет! Нашёл твой блог по Яндекс Директу. Я Саша, делаю быстрые сайты с калькуляторами, Telegram-боты и Mini Apps на чистом коде (работаю официально как ИП).\n\nЗнаю, что у директологов с опытом регулярно бывают клиенты, которым перед запуском нужно быстро обновить посадочную или прикрутить калькулятор/бота. Могу закрывать это за 2–5 дней за фикс или с комиссией 15–20%.\n\nПримеры работ и живой Mini App собрал тут: https://t.me/sasha_dev_ekb . Бывает нужен такой подрядчик под рукой?"
+        },
+        {
+          id: "p14",
+          group: "rf",
+          name: "Роман Скороходов",
+          tag: "marketingbezpontov.ru",
+          tg: "vjobindirect",
+          site: "https://marketingbezpontov.ru/",
+          info: "Директолог с 2014 года, снижение CPA, квизы стоимости",
+          msg: "Роман, привет! Увидел твой сайт по Директу и квизам стоимости. Я Саша, делаю быстрые сайты с калькуляторами, Telegram-боты и Mini Apps на чистом коде (работаю официально как ИП).\n\nЕсли клиентам под твои кампании нужны кастомный калькулятор, быстрая посадочная или бот заявок в Telegram — могу собирать за 2–5 дней. Условия гибкие: фикс под тебя или твои 15–20% с оплаты клиента.\n\nПримеры работ и живой Mini App тут: https://t.me/sasha_dev_ekb . Актуально познакомиться на 10 минут?"
+        },
+        {
+          id: "p15",
+          group: "rf",
+          name: "Автор «Яндекс Директ от А до Я»",
+          tag: "Канал @Ydirect",
+          tg: "zvoronin",
+          site: "https://t.me/s/Ydirect",
+          info: "Авторский канал по Яндекс Директу, открыт к вопросам в ЛС",
+          msg: "Привет! Нашёл твой канал «Яндекс Директ от А до Я». Я Саша, делаю быстрые сайты с калькуляторами, Telegram-боты и Mini Apps на чистом коде (без конструкторов, работаю официально как ИП).\n\nИщу 2–3 практиков по Директу в партнёры: если клиенту перед запуском нужна быстрая посадочная, починка мобильной версии или бот заявок — могу закрывать это за 2–5 дней (за фикс или с комиссией 15–20%).\n\nПримеры работ и живой Mini App здесь: https://t.me/sasha_dev_ekb . Актуально иметь такой контакт под рукой?"
+        }
+      ];
+
+      var STORAGE_KEY = "vibe_partners_pack1_2026";
+      var state = {};
+      try {
+        state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      } catch (e) {}
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      function copyText(text, btn) {
+        function done() {
+          var old = btn.getAttribute("data-label") || btn.textContent;
+          btn.setAttribute("data-label", old);
+          btn.textContent = "Скопировано ✓";
+          btn.classList.add("copied");
+          setTimeout(function () {
+            btn.textContent = old;
+            btn.classList.remove("copied");
+          }, 1600);
+        }
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(done).catch(fallback);
+        } else {
+          fallback();
+        }
+        function fallback() {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.top = "0";
+          ta.style.left = "-9999px";
+          document.body.appendChild(ta);
+          ta.focus();
+          ta.select();
+          ta.setSelectionRange(0, 99999);
+          try { document.execCommand("copy"); done(); } catch (e) {}
+          document.body.removeChild(ta);
+        }
+      }
+
+      var currentFilter = "all";
+
+      function updateStats() {
+        var sent = 0, replied = 0, call = 0;
+        contacts.forEach(function (c) {
+          var st = (state[c.id] && state[c.id].status) || "new";
+          if (st === "sent" || st === "replied" || st === "call") sent++;
+          if (st === "replied" || st === "call") replied++;
+          if (st === "call") call++;
+        });
+        document.getElementById("st-sent").textContent = sent;
+        document.getElementById("st-replied").textContent = replied;
+        document.getElementById("st-call").textContent = call;
+      }
+
+      function render() {
+        var root = document.getElementById("cards");
+        root.innerHTML = "";
+        contacts.forEach(function (c, idx) {
+          var entry = state[c.id] || { status: "new", note: "" };
+          if (currentFilter === "ekb" && c.group !== "ekb") return;
+          if (currentFilter === "rf" && c.group !== "rf") return;
+          if (currentFilter === "todo" && entry.status !== "new") return;
+
+          var card = document.createElement("article");
+          card.className = "card status-" + entry.status;
+
+          card.innerHTML =
+            '<div class="card-top">' +
+              '<div>' +
+                '<div class="card-title-row">' +
+                  '<span class="card-num">' + (idx + 1) + '</span>' +
+                  '<span class="card-name">' + c.name + '</span>' +
+                  '<span class="pill ' + (c.group === "ekb" ? "pill-ekb" : "pill-rf") + '">' + c.tag + '</span>' +
+                '</div>' +
+                '<div class="card-meta">' + c.info + ' · <a href="' + c.site + '" target="_blank" rel="noopener">источник</a></div>' +
+              '</div>' +
+              '<select class="status-select" data-id="' + c.id + '">' +
+                '<option value="new"' + (entry.status === "new" ? " selected" : "") + '>Не писал</option>' +
+                '<option value="sent"' + (entry.status === "sent" ? " selected" : "") + '>Написал</option>' +
+                '<option value="replied"' + (entry.status === "replied" ? " selected" : "") + '>Ответил</option>' +
+                '<option value="call"' + (entry.status === "call" ? " selected" : "") + '>Созвон / партнёр</option>' +
+                '<option value="skip"' + (entry.status === "skip" ? " selected" : "") + '>Мимо</option>' +
+              '</select>' +
+            '</div>' +
+            '<div class="msg-box" id="msg-' + c.id + '"></div>' +
+            '<div class="card-actions">' +
+              '<button class="btn-copy" type="button" data-copy="' + c.id + '">Скопировать текст</button>' +
+              '<a class="btn-primary" href="https://t.me/' + c.tg + '" target="_blank" rel="noopener">Открыть @' + c.tg + '</a>' +
+              '<input class="note-input" type="text" data-note="' + c.id + '" placeholder="Заметка (что ответил, когда созвон...)" value="">' +
+            '</div>';
+
+          card.querySelector("#msg-" + c.id).textContent = c.msg;
+          card.querySelector("[data-note='" + c.id + "']").value = entry.note || "";
+
+          card.querySelector(".status-select").addEventListener("change", function (e) {
+            state[c.id] = Object.assign({ status: "new", note: "" }, state[c.id], { status: e.target.value });
+            saveState();
+            updateStats();
+            render();
+          });
+
+          card.querySelector("[data-note='" + c.id + "']").addEventListener("input", function (e) {
+            state[c.id] = Object.assign({ status: "new", note: "" }, state[c.id], { note: e.target.value });
+            saveState();
+          });
+
+          card.querySelector("[data-copy='" + c.id + "']").addEventListener("click", function () {
+            copyText(c.msg, this);
+          });
+
+          root.appendChild(card);
+        });
+        updateStats();
+      }
+
+      document.querySelectorAll(".filter-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.querySelectorAll(".filter-btn").forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          currentFilter = btn.getAttribute("data-filter");
+          render();
+        });
+      });
+
+      document.getElementById("copy-summary").addEventListener("click", function () {
+        var sent = [], replied = [], call = [];
+        contacts.forEach(function (c) {
+          var st = (state[c.id] && state[c.id].status) || "new";
+          var note = (state[c.id] && state[c.id].note) ? " (" + state[c.id].note + ")" : "";
+          if (st === "sent") sent.push(c.name + " @" + c.tg + note);
+          if (st === "replied") replied.push(c.name + " @" + c.tg + note);
+          if (st === "call") call.push(c.name + " @" + c.tg + note);
+        });
+        var text = [
+          "Итоги по пачке 1 партнёров-директологов:",
+          "• Написал: " + (sent.length + replied.length + call.length) + " из " + contacts.length,
+          "• Ответили: " + (replied.length + call.length),
+          "• Созвон / в работе: " + call.length,
+          replied.length ? "\nОтветили:\n- " + replied.join("\n- ") : "",
+          call.length ? "\nСозвон / в работе:\n- " + call.join("\n- ") : ""
+        ].filter(Boolean).join("\n");
+        copyText(text, this);
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
